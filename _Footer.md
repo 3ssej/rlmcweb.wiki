@@ -1,2 +1,3 @@
 
-_Website: http://mcreal.life_ _IP: play.mcreal.life_
+_Website: [http://mcreal.life](http://mcreal.life)_ 
+_IP: play.mcreal.life_
