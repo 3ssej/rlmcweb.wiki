@@ -16,6 +16,6 @@ To manually download the server's pack, please follow these steps:
 1. Once you get to the main menu, go to _Options -> Resource Packs_
 1. Select _Open Resource Pack Folder_
 1. This will open a folder. Paste the file that you copied in step one into this folder
-1. Now, go back to Minecraft and click _Done_, then open up __Resource Packs__ once again
-1. Select the resource pack under _Available Resource Packs_ and click __Done__
+1. Now, go back to Minecraft and click _Done_, then open up _Resource Packs_ once again
+1. Select the resource pack under _Available Resource Packs_ and click _Done_
 You're now finished with the installation!
