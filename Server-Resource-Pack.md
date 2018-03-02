@@ -1,4 +1,3 @@
-# Server Resource Pack
 
 While playing on our server, it is recommended that you play with the server resource pack on. This can be installed in a variety of ways.
 
